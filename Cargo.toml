@@ -1,0 +1,17 @@
+[package]
+name = "ferris-in-wasm"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1
+panic = "abort"
+
+[dependencies]
+ferris-says = "0.3.2"
+wit-bindgen = "0.53.1"

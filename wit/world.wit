@@ -1,0 +1,14 @@
+package sizumita:ferris@0.1.0;
+
+/// A wrapper of ferris-says crate.
+@since(version = 0.1.0)
+interface says {
+    @since(version = 0.1.0)
+    say: func(text: string);
+}
+
+@since(version = 0.1.0)
+world exports {
+    @since(version = 0.1.0)
+    export says;
+}
